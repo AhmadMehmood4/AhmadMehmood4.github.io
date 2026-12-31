@@ -1,0 +1,53 @@
+* Three-stage MOSFET amplifier, transcribed from 404_project.kicad_sch
+* Put this beside nmos_t.txt and pmos_t.txt, replace "temp+dtemp" with "temper+dtemp"
+* in both model files (ngspice syntax), then run: ngspice -b mosfet_amplifier.cir
+.include nmos_t.txt
+.include pmos_t.txt
+VDD vdd 0 3.3
+VIN in 0 dc 0 ac 1 sin(0 5m 1k)
+C1 in g2 100n
+R1 vdd g1 1.10meg
+R2 g1 0 2.2meg
+R3 vdd g2 2.29meg
+R4 g2 0 1meg
+XM1 o1 g1 vdd vdd pmos_3p3 w=23.4u l=0.5u
+XM2 o1 g2 0 0 nmos_3p3 w=6.6u l=0.5u
+C2 o1 g4 100n
+R19 vdd g3 1.10meg
+R20 g3 0 2.2meg
+R9 vdd g4 2.29meg
+R10 g4 0 1meg
+XQ1 o2 g3 vdd vdd pmos_3p3 w=23.4u l=0.5u
+XQ2 o2 g4 0 0 nmos_3p3 w=6.6u l=0.5u
+C4 o2 g5 100n
+R17 vdd g5 1.0meg
+R18 g5 0 2.0meg
+XQ5 vdd g5 vo 0 nmos_3p3 w=24u l=1u
+RS1 vo 0 150k
+CL1 vo 0 2p
+RL1 vo 0 10k
+.control
+op
+print v(o1) v(o2) v(vo) i(vdd) v(g5)
+let pw = -3.3*i(vdd)
+print pw
+ac dec 100 10 100meg
+let g = vdb(vo)
+let g1 = vdb(o1)
+let g2 = vdb(o2)-vdb(g4)
+let g3 = vdb(vo)-vdb(g5)
+meas ac mid find g at=6274
+meas ac s1 find g1 at=6274
+meas ac s2 find g2 at=6274
+meas ac s3 find g3 at=6274
+meas ac gmax max g
+let thr = gmax-3
+meas ac fh when g=thr fall=1
+let zin = mag(1/i(vin))
+meas ac zi find zin at=6274
+tran 1u 5m
+meas tran vmax max v(vo)
+meas tran vmin min v(vo)
+quit
+.endc
+.end
