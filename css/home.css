@@ -1,0 +1,13 @@
+/* Homepage only: featured maze robot and the Cedar Ridge card */
+.f5 .vz{display:grid;grid-template-columns:minmax(0,1.93fr) minmax(0,1fr);gap:22px;align-items:stretch}
+.hmz{border:1px solid var(--line);border-radius:7px;overflow:hidden;background:light-dark(#e6dfd1,#0f1928);display:flex;flex-direction:column}.hmz .mztop{padding:clamp(6px,1.2vw,18px);margin:auto 0}
+.hmb{display:flex;flex-wrap:wrap;gap:8px 26px;align-items:center;padding:12px 18px;border-top:1px solid var(--line);background:var(--sf)}.hmb .btn{min-height:44px;min-width:92px}.hmb p{margin:0;color:var(--mut);font-size:16px}.hmb b{font:500 16px var(--m);color:var(--ink)}.hmb p:nth-of-type(1) b{display:inline-block;min-width:5.6em}.hmb a{margin-left:auto;font-weight:500;display:inline-flex;align-items:center;min-height:44px}
+#hz-tr polyline{fill:none;stroke-width:4;stroke-linejoin:round;stroke-linecap:round}#hz-tr .t1{stroke:#12a294}#hz-tr .t2{stroke:#d0822c;stroke-dasharray:2 8;stroke-width:5}#hz-sn circle{fill:#fff;fill-opacity:.85;stroke:#1b2532;stroke-width:1.4}#hz-sn .on circle{fill:#ff9d2e;fill-opacity:1}
+.hrb{position:relative;display:block;border:1px solid #22354b;border-radius:7px;overflow:hidden;background:#0a1322}.hrb img{width:100%;height:100%;object-fit:cover;transition:transform .7s cubic-bezier(.2,.7,.2,1)}.hrb:hover img{transform:scale(1.018)}.hrb span{position:absolute;left:16px;bottom:14px;color:#e8edf2;font-weight:500;text-decoration:underline;text-underline-offset:4px}
+.un5{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:20px 64px;margin-top:36px;align-items:start}.un5 .st{margin-top:4px}
+.cd2{position:relative;width:calc(100% + 36px);height:calc(100% + 36px);margin:-18px;background:light-dark(#fbf7ee,#0e1826)}.cd2 img{position:absolute;max-width:none}.cd2 .im-d,.cd2 .im-l{left:0;top:12px;width:100%;height:auto}.cd2 .gm{right:18px;bottom:16px;width:46%;height:auto;border:1px solid var(--line);border-radius:5px;box-shadow:0 14px 34px #02081255}
+@media(min-width:901px){.bn4 .sp.h6{grid-column:span 6}}
+@media(max-width:900px){.f5 .vz,.un5{grid-template-columns:minmax(0,1fr)}.hrb{aspect-ratio:62/74}.un5{margin-top:26px}}
+@media(max-width:600px){.hmb a{margin-left:0;width:100%}.cd2{width:calc(100% + 24px);height:calc(100% + 24px);margin:-12px}.cd2 .gm{width:62%}}
+@media(prefers-reduced-motion:reduce){.hrb img{transition:none}}
+@media(min-width:601px) and (max-width:900px){.hrb{aspect-ratio:auto;height:660px}.hrb img{object-position:50% 35%}}
