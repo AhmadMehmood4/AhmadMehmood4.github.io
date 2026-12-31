@@ -1,0 +1,25 @@
+/* Robot hardware architecture. Loaded only by projects/maze-robot.html */
+.rha{display:grid;grid-template-columns:minmax(0,7fr) minmax(0,5fr);gap:24px clamp(24px,3.2vw,52px);align-items:start;margin-top:26px}
+.rhv{color-scheme:dark;position:relative;border-radius:9px;overflow:hidden;border:1px solid #22354b;background:radial-gradient(60% 55% at 52% 46%,#14375a99,transparent 75%),radial-gradient(45% 40% at 30% 80%,#0f4a4a66,transparent 75%),linear-gradient(#070d18,#0a1322);color:#e8edf2}
+.rob3{max-height:620px;margin:auto}.rob3 polygon,.rob3 ellipse,.rob3 path{stroke:none}
+.flr{fill:#0d1a2b}.fg{stroke:#4f86b01f;stroke-width:.8}.tpe{fill:#02050a}.shg{fill:url(#fs1)}.sh2{fill:#00000059}
+.pf1{fill:url(#pg1)}.pf2{fill:url(#pg2)}.pe1{fill:#1c6b45}.pe2{fill:#0f4429}
+.scr{fill:#d5dde4}.sl{stroke:#6c7884;stroke-width:1.1}.rw{fill:#c4524c}.pn{fill:#d9bf73}
+.ty0{fill:#1c232c}.ty1{fill:#11161d}.ty2{fill:#080b10}.hb1{fill:#8b98a6}.hb2{fill:#333e4a}
+.mot{fill:#d9b45a}.mol{fill:#a9853a}.mor{fill:#7c5f26}.bat{fill:#3c5674}.bal{fill:#2a3f58}.bar{fill:#1c2c40}.smt{fill:#d8cba8}.sml{fill:#9f9068}.smr{fill:#7a6d4c}.aut{fill:#f0d284}.aul{fill:#c39f49}.aur{fill:#8f7330}
+.sot{fill:#d5dde4}.sol{fill:#93a1af}.sor{fill:#5c6b7a}
+.rob3 .dkt{fill:#2c3440}.rob3 .dkl{fill:#1a2029}.rob3 .dkr{fill:#10151c}.rob3 .stt{fill:#c7d0d9}.rob3 .stl{fill:#8c99a6}.rob3 .str{fill:#5e6b78}
+.tr{stroke:#7fd3a5;stroke-width:1;opacity:.55}.tf{stroke:#8ff7ea;stroke-width:2;stroke-linecap:round;stroke-dasharray:12 88;animation:rtf 4.6s linear infinite}@keyframes rtf{from{stroke-dashoffset:12}to{stroke-dashoffset:-88}}
+.lb1{fill:#0c1a20}.lb2{fill:url(#lg1)}.lct{font-family:"Plex Mono",monospace;font-weight:500;fill:#0b2540;white-space:pre}.slk{font-family:"Plex Mono",monospace;font-weight:500;fill:#eafff5}.ck2{font-family:"Plex Mono",monospace;font-weight:500;fill:#aab6c2}
+.gl0{fill:#6dffb03d}.gl1{fill:#7dffb9}.rl1{fill:#a83a34}.led2{fill:#f3b562}.wr{stroke-width:3.4;stroke-linecap:round;stroke-linejoin:round}.wr.r{stroke:#cf4a42}.wr.k{stroke:#05080c}.wsk2{stroke:#b4c1cd;stroke-width:3;stroke-linecap:round;stroke-linejoin:round}
+.bc{fill:url(#bg1);opacity:.45}.bs{fill:#4fe0d2;opacity:.2}.bm.on .bc{opacity:.9}.bm.on .bs{fill:#f3b562;opacity:.75}.bm.on{animation:rbm 3s ease-in-out infinite}@keyframes rbm{50%{opacity:.6}}
+.gd{stroke:#7fb6e6;stroke-width:1;stroke-dasharray:3 6;opacity:.38;transition:opacity .3s}
+.hp{cursor:pointer;transition:opacity .25s,filter .25s}.rob3.pk .hp:not(.on){filter:brightness(.7) saturate(.8)}.rob3 .hp.on{filter:brightness(1.14)}
+.hc{cursor:pointer;transition:opacity .25s}.hc circle{fill:#4fe0d2}.hc polyline{stroke:#7fa3c4;stroke-width:1.1}.hc .h1{font:600 18.5px Archivo,Arial,sans-serif;fill:#e8edf2}.hc .h2{font:400 15.5px "Plex Sans",Arial,sans-serif;fill:#a4b2c2}.rob3.pk .hc:not(.on){opacity:.55}.hc.on .h1{fill:#4fe0d2}.hc.on polyline{stroke:#4fe0d2;stroke-width:1.6}
+.tier{transition:transform .8s cubic-bezier(.4,0,.2,1)}.asm1 .t2{transform:translateY(72px)}.asm1 .t3{transform:translateY(138px)}.asm1 .t4{transform:translateY(157px)}.asm1 .gd,.asm1 .hc{opacity:0!important;pointer-events:none}
+.rhb{position:absolute;right:14px;bottom:14px;display:flex;border:1px solid #55708b;border-radius:6px;overflow:hidden;background:#0a1322}.rhb button{min-height:44px;padding:0 15px;border:0;background:none;color:#a4b2c2;font-weight:600;font-size:15px;cursor:pointer}.rhb button[aria-pressed=true]{background:#35b8ac;color:#07131c}
+.rhl{list-style:none;margin:0!important;padding:0!important;max-width:none!important;border-top:1px solid var(--line)}.rhl li{margin:0!important;border-bottom:1px solid var(--line)}.rhl button{display:block;width:100%;text-align:left;background:none;border:0;padding:11px 0;min-height:48px;cursor:pointer;font:600 17px/1.3 var(--h);color:var(--ink)}.rhl button:hover{color:var(--teal)}.rhl button[aria-expanded=true]{color:var(--teal)}.rhl div{padding:0 0 14px}.rhl p{margin:0;font-size:16px;line-height:1.5}.rhl p+p{margin-top:6px;color:var(--mut);font-size:15px}
+.rhn{margin-top:14px;max-width:none}.rhn a{white-space:nowrap}
+@media(max-width:1100px){.rha{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:620px){.hc{display:none}.rhb{position:static;margin:12px 12px 0;width:fit-content}.rob3{width:128%;margin-left:-14%}}
+@media(prefers-reduced-motion:reduce){.tier{transition:none}}
